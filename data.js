@@ -1,5 +1,5 @@
 const SITE_DATA = {
-  "lastUpdated": "2026-12-05",
+  "lastUpdated": "2026-12-06",
   "hero": {
     "totalComplaints": 28000,
     "refundRequestRate": 90.83,
@@ -16,7 +16,7 @@ const SITE_DATA = {
   "platforms": [
     {
       "name": "大麦网",
-      "complaints": 110779,
+      "complaints": 110785,
       "resolveRate": "5.5%",
       "barWidth": 100.0
     },
@@ -7404,6 +7404,38 @@ const SITE_DATA = {
         {
           "name": "大麦网",
           "complaints": 110779
+        },
+        {
+          "name": "猫眼",
+          "complaints": 48267
+        },
+        {
+          "name": "秀动",
+          "complaints": 4300
+        },
+        {
+          "name": "淘票票",
+          "complaints": 4226
+        },
+        {
+          "name": "摩天轮票务",
+          "complaints": 3369
+        },
+        {
+          "name": "纷玩岛",
+          "complaints": 477
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "hero": {
+        "totalComplaints": 28000
+      },
+      "platforms": [
+        {
+          "name": "大麦网",
+          "complaints": 110785
         },
         {
           "name": "猫眼",
