@@ -1,5 +1,5 @@
 const SITE_DATA = {
-  "lastUpdated": "2026-12-19",
+  "lastUpdated": "2026-12-20",
   "hero": {
     "totalComplaints": 28000,
     "refundRequestRate": 90.83,
@@ -16,13 +16,13 @@ const SITE_DATA = {
   "platforms": [
     {
       "name": "大麦网",
-      "complaints": 110879,
+      "complaints": 110883,
       "resolveRate": "5.5%",
       "barWidth": 100.0
     },
     {
       "name": "猫眼",
-      "complaints": 48338,
+      "complaints": 48340,
       "resolveRate": "31.67%",
       "barWidth": 43.6
     },
@@ -40,8 +40,8 @@ const SITE_DATA = {
     },
     {
       "name": "摩天轮票务",
-      "complaints": 3376,
-      "resolveRate": "68.13%",
+      "complaints": 3378,
+      "resolveRate": "68.09%",
       "barWidth": 3.0
     },
     {
@@ -7868,6 +7868,38 @@ const SITE_DATA = {
         {
           "name": "摩天轮票务",
           "complaints": 3376
+        },
+        {
+          "name": "纷玩岛",
+          "complaints": 477
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "hero": {
+        "totalComplaints": 28000
+      },
+      "platforms": [
+        {
+          "name": "大麦网",
+          "complaints": 110883
+        },
+        {
+          "name": "猫眼",
+          "complaints": 48340
+        },
+        {
+          "name": "秀动",
+          "complaints": 4300
+        },
+        {
+          "name": "淘票票",
+          "complaints": 4226
+        },
+        {
+          "name": "摩天轮票务",
+          "complaints": 3378
         },
         {
           "name": "纷玩岛",
