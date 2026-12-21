@@ -1,4 +1,5 @@
 import copy
+from datetime import datetime, timedelta, timezone
 import sys
 import unittest
 from pathlib import Path
@@ -11,7 +12,14 @@ from validate_data import validate
 
 
 class DataTests(unittest.TestCase):
-    def setUp(self): self.data = load_data()
+    def setUp(self):
+        self.data = load_data()
+        # Simulate a new collection day regardless of how long live data has accumulated.
+        latest = max(datetime.fromisoformat(p['observedAt']) for p in self.data['platforms'])
+        day = latest.astimezone(timezone.utc).date() + timedelta(days=1)
+        self.first_time = f'{day}T02:00:00+00:00'
+        self.second_time = f'{day}T08:00:00+00:00'
+        self.day = str(day)
 
     def test_current_contract(self): validate(self.data)
 
@@ -20,16 +28,16 @@ class DataTests(unittest.TestCase):
         return {'raw': raw, 'values': parse_statistics({'code': 200, 'data': raw}), 'url': 'https://api.xfb315.com/brand/getBrandStatistics'}
 
     def test_success_updates_counts_and_preserves_report_periods(self):
-        result = collect(self.data, lambda _: self.response(), now='2026-12-21T02:00:00+00:00')
+        result = collect(self.data, lambda _: self.response(), now=self.first_time)
         self.assertTrue(all(p['complaints'] == 100 for p in result['platforms']))
         self.assertEqual(result['reports'], self.data['reports'])
         self.assertEqual(result['reviewedAt'], self.data['reviewedAt'])
-        self.assertEqual(result['lastSuccessfulFetchAt'], '2026-12-21T02:00:00+00:00')
+        self.assertEqual(result['lastSuccessfulFetchAt'], self.first_time)
         validate(result)
 
     def test_all_failures_preserve_success_times_values_and_history(self):
         def failed(_): raise ValueError('unavailable')
-        result = collect(self.data, failed, now='2026-12-21T02:00:00+00:00')
+        result = collect(self.data, failed, now=self.first_time)
         for old, new in zip(self.data['platforms'], result['platforms']):
             for key in ('observedAt', 'complaints', 'completedCount', 'replyCount'): self.assertEqual(old[key], new[key])
             self.assertEqual(new['status'], 'stale')
@@ -41,22 +49,22 @@ class DataTests(unittest.TestCase):
         def partial(platform):
             if platform['id'] == 'damai': raise ValueError('failed')
             return self.response()
-        result = collect(self.data, partial, now='2026-12-21T02:00:00+00:00')
+        result = collect(self.data, partial, now=self.first_time)
         self.assertEqual(result['platforms'][0]['observedAt'], self.data['platforms'][0]['observedAt'])
         self.assertNotIn('damai', [p['id'] for p in result['history'][-1]['platforms']])
         validate(result)
 
     def test_same_day_replaces_values_without_erasing_earlier_success(self):
-        first = collect(self.data, lambda _: self.response(100), now='2026-12-21T02:00:00+00:00')
+        first = collect(self.data, lambda _: self.response(100), now=self.first_time)
         def partial(platform):
             if platform['id'] == 'damai': raise ValueError('failed')
             return self.response(200)
-        second = collect(first, partial, now='2026-12-21T08:00:00+00:00')
-        snapshots = [h for h in second['history'] if h['date'] == '2026-12-21']
+        second = collect(first, partial, now=self.second_time)
+        snapshots = [h for h in second['history'] if h['date'] == self.day]
         self.assertEqual(len(snapshots), 1)
         records = {p['id']: p for p in snapshots[0]['platforms']}
         self.assertEqual(records['damai']['complaints'], 100)
-        self.assertEqual(records['damai']['observedAt'], '2026-12-21T02:00:00+00:00')
+        self.assertEqual(records['damai']['observedAt'], self.first_time)
         self.assertEqual(records['maoyan']['complaints'], 200)
         validate(second)
 
