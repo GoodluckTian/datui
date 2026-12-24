@@ -1,8 +1,8 @@
 const SITE_DATA = {
   "schemaVersion": 3,
   "reviewedAt": "2026-12-20T15:10:40+00:00",
-  "lastAttemptAt": "2026-12-23T22:57:18+00:00",
-  "lastSuccessfulFetchAt": "2026-12-23T22:57:18+00:00",
+  "lastAttemptAt": "2026-12-24T06:07:01+00:00",
+  "lastSuccessfulFetchAt": "2026-12-24T06:07:01+00:00",
   "scopeNote": "报告样本、品牌累计投诉和本站采集快照分别展示。投诉量不代表订单投诉率；已完成、已回复均不等于已经退款。",
   "sources": [
     {
@@ -224,7 +224,7 @@ const SITE_DATA = {
       "replyCount": 19,
       "sourceId": "xfb-live",
       "sourceUrl": "https://www.xfb365.com/brands/18293",
-      "observedAt": "2026-12-23T22:57:18+00:00",
+      "observedAt": "2026-12-24T06:07:01+00:00",
       "period": "源站累计，起始日期未披露",
       "status": "observed"
     },
@@ -232,12 +232,12 @@ const SITE_DATA = {
       "id": "maoyan",
       "name": "猫眼",
       "brandId": 18295,
-      "complaints": 48358,
-      "completedCount": 47696,
-      "replyCount": 47111,
+      "complaints": 48377,
+      "completedCount": 47697,
+      "replyCount": 47133,
       "sourceId": "xfb-live",
       "sourceUrl": "https://www.xfb365.com/brands/18295",
-      "observedAt": "2026-12-23T22:57:18+00:00",
+      "observedAt": "2026-12-24T06:07:01+00:00",
       "period": "源站累计，起始日期未披露",
       "status": "observed"
     },
@@ -245,12 +245,12 @@ const SITE_DATA = {
       "id": "showstart",
       "name": "秀动",
       "brandId": 24990,
-      "complaints": 5107,
+      "complaints": 5109,
       "completedCount": 5097,
       "replyCount": 235,
       "sourceId": "xfb-live",
       "sourceUrl": "https://www.xfb365.com/brands/24990",
-      "observedAt": "2026-12-23T22:57:18+00:00",
+      "observedAt": "2026-12-24T06:07:01+00:00",
       "period": "源站累计，起始日期未披露",
       "status": "observed"
     },
@@ -258,12 +258,12 @@ const SITE_DATA = {
       "id": "taopiaopiao",
       "name": "淘票票",
       "brandId": 18299,
-      "complaints": 5267,
+      "complaints": 5268,
       "completedCount": 5236,
       "replyCount": 6,
       "sourceId": "xfb-live",
       "sourceUrl": "https://www.xfb365.com/brands/18299",
-      "observedAt": "2026-12-23T22:57:18+00:00",
+      "observedAt": "2026-12-24T06:07:01+00:00",
       "period": "源站累计，起始日期未披露",
       "status": "observed"
     },
@@ -271,12 +271,12 @@ const SITE_DATA = {
       "id": "motianlun",
       "name": "摩天轮票务",
       "brandId": 18319,
-      "complaints": 3379,
-      "completedCount": 3378,
-      "replyCount": 2432,
+      "complaints": 3383,
+      "completedCount": 3379,
+      "replyCount": 2433,
       "sourceId": "xfb-live",
       "sourceUrl": "https://www.xfb365.com/brands/18319",
-      "observedAt": "2026-12-23T22:57:18+00:00",
+      "observedAt": "2026-12-24T06:07:01+00:00",
       "period": "源站累计，起始日期未披露",
       "status": "observed"
     },
@@ -289,7 +289,7 @@ const SITE_DATA = {
       "replyCount": 0,
       "sourceId": "xfb-live",
       "sourceUrl": "https://www.xfb365.com/brands/54467",
-      "observedAt": "2026-12-23T22:57:18+00:00",
+      "observedAt": "2026-12-24T06:07:01+00:00",
       "period": "源站累计，起始日期未披露",
       "status": "observed"
     }
@@ -446,6 +446,44 @@ const SITE_DATA = {
           "observedAt": "2026-12-23T22:57:18+00:00"
         }
       ]
+    },
+    {
+      "date": "2026-12-24",
+      "sourceId": "xfb-live",
+      "status": "observed",
+      "fetchedAt": "2026-12-24T06:07:01+00:00",
+      "platforms": [
+        {
+          "id": "damai",
+          "complaints": 110923,
+          "observedAt": "2026-12-24T06:07:01+00:00"
+        },
+        {
+          "id": "maoyan",
+          "complaints": 48377,
+          "observedAt": "2026-12-24T06:07:01+00:00"
+        },
+        {
+          "id": "showstart",
+          "complaints": 5109,
+          "observedAt": "2026-12-24T06:07:01+00:00"
+        },
+        {
+          "id": "taopiaopiao",
+          "complaints": 5268,
+          "observedAt": "2026-12-24T06:07:01+00:00"
+        },
+        {
+          "id": "motianlun",
+          "complaints": 3383,
+          "observedAt": "2026-12-24T06:07:01+00:00"
+        },
+        {
+          "id": "fenwandao",
+          "complaints": 3315,
+          "observedAt": "2026-12-24T06:07:01+00:00"
+        }
+      ]
     }
   ],
   "cases": [
@@ -501,8 +539,8 @@ const SITE_DATA = {
   "collection": {
     "damai": {
       "status": "success",
-      "lastAttemptAt": "2026-12-23T22:57:18+00:00",
-      "lastSuccessAt": "2026-12-23T22:57:18+00:00",
+      "lastAttemptAt": "2026-12-24T06:07:01+00:00",
+      "lastSuccessAt": "2026-12-24T06:07:01+00:00",
       "url": "https://api.xfb315.com/brand/getBrandStatistics?brand_id=18293&type=all",
       "response": {
         "total": 110923,
@@ -515,64 +553,64 @@ const SITE_DATA = {
     },
     "maoyan": {
       "status": "success",
-      "lastAttemptAt": "2026-12-23T22:57:18+00:00",
-      "lastSuccessAt": "2026-12-23T22:57:18+00:00",
+      "lastAttemptAt": "2026-12-24T06:07:01+00:00",
+      "lastSuccessAt": "2026-12-24T06:07:01+00:00",
       "url": "https://api.xfb315.com/brand/getBrandStatistics?brand_id=18295&type=all",
       "response": {
-        "total": 48358,
-        "end": 47696,
-        "reply_count": 47111,
+        "total": 48377,
+        "end": 47697,
+        "reply_count": 47133,
         "solve": 15308,
-        "solve_rate": 31.66,
-        "end_rate": 98.63
+        "solve_rate": 31.64,
+        "end_rate": 98.59
       }
     },
     "showstart": {
       "status": "success",
-      "lastAttemptAt": "2026-12-23T22:57:18+00:00",
-      "lastSuccessAt": "2026-12-23T22:57:18+00:00",
+      "lastAttemptAt": "2026-12-24T06:07:01+00:00",
+      "lastSuccessAt": "2026-12-24T06:07:01+00:00",
       "url": "https://api.xfb315.com/brand/getBrandStatistics?brand_id=24990&type=all",
       "response": {
-        "total": 5107,
+        "total": 5109,
         "end": 5097,
         "reply_count": 235,
         "solve": 573,
         "solve_rate": 11.22,
-        "end_rate": 99.8
+        "end_rate": 99.77
       }
     },
     "taopiaopiao": {
       "status": "success",
-      "lastAttemptAt": "2026-12-23T22:57:18+00:00",
-      "lastSuccessAt": "2026-12-23T22:57:18+00:00",
+      "lastAttemptAt": "2026-12-24T06:07:01+00:00",
+      "lastSuccessAt": "2026-12-24T06:07:01+00:00",
       "url": "https://api.xfb315.com/brand/getBrandStatistics?brand_id=18299&type=all",
       "response": {
-        "total": 5267,
+        "total": 5268,
         "end": 5236,
         "reply_count": 6,
         "solve": 556,
-        "solve_rate": 10.56,
-        "end_rate": 99.41
+        "solve_rate": 10.55,
+        "end_rate": 99.39
       }
     },
     "motianlun": {
       "status": "success",
-      "lastAttemptAt": "2026-12-23T22:57:18+00:00",
-      "lastSuccessAt": "2026-12-23T22:57:18+00:00",
+      "lastAttemptAt": "2026-12-24T06:07:01+00:00",
+      "lastSuccessAt": "2026-12-24T06:07:01+00:00",
       "url": "https://api.xfb315.com/brand/getBrandStatistics?brand_id=18319&type=all",
       "response": {
-        "total": 3379,
-        "end": 3378,
-        "reply_count": 2432,
-        "solve": 2302,
-        "solve_rate": 68.13,
-        "end_rate": 99.97
+        "total": 3383,
+        "end": 3379,
+        "reply_count": 2433,
+        "solve": 2303,
+        "solve_rate": 68.08,
+        "end_rate": 99.88
       }
     },
     "fenwandao": {
       "status": "success",
-      "lastAttemptAt": "2026-12-23T22:57:18+00:00",
-      "lastSuccessAt": "2026-12-23T22:57:18+00:00",
+      "lastAttemptAt": "2026-12-24T06:07:01+00:00",
+      "lastSuccessAt": "2026-12-24T06:07:01+00:00",
       "url": "https://api.xfb315.com/brand/getBrandStatistics?brand_id=54467&type=all",
       "response": {
         "total": 3315,
