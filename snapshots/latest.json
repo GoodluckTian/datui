@@ -1,15 +1,15 @@
 {
-  "lastAttemptAt": "2027-01-01T06:56:12+00:00",
-  "lastSuccessfulFetchAt": "2027-01-01T06:56:12+00:00",
+  "lastAttemptAt": "2027-01-01T19:52:55+00:00",
+  "lastSuccessfulFetchAt": "2027-01-01T19:52:55+00:00",
   "note": "Source cumulative brand statistics; completed and replied are not confirmed refunds.",
   "brands": {
     "damai": {
       "status": "success",
-      "lastAttemptAt": "2027-01-01T06:56:12+00:00",
-      "lastSuccessAt": "2027-01-01T06:56:12+00:00",
+      "lastAttemptAt": "2027-01-01T19:52:55+00:00",
+      "lastSuccessAt": "2027-01-01T19:52:55+00:00",
       "url": "https://api.xfb315.com/brand/getBrandStatistics?brand_id=18293&type=all",
       "response": {
-        "total": 110976,
+        "total": 110979,
         "end": 110188,
         "reply_count": 19,
         "solve": 6104,
@@ -19,22 +19,22 @@
     },
     "maoyan": {
       "status": "success",
-      "lastAttemptAt": "2027-01-01T06:56:12+00:00",
-      "lastSuccessAt": "2027-01-01T06:56:12+00:00",
+      "lastAttemptAt": "2027-01-01T19:52:55+00:00",
+      "lastSuccessAt": "2027-01-01T19:52:55+00:00",
       "url": "https://api.xfb315.com/brand/getBrandStatistics?brand_id=18295&type=all",
       "response": {
-        "total": 48437,
+        "total": 48438,
         "end": 47709,
-        "reply_count": 47182,
+        "reply_count": 47183,
         "solve": 15317,
         "solve_rate": 31.62,
-        "end_rate": 98.5
+        "end_rate": 98.49
       }
     },
     "showstart": {
       "status": "success",
-      "lastAttemptAt": "2027-01-01T06:56:12+00:00",
-      "lastSuccessAt": "2027-01-01T06:56:12+00:00",
+      "lastAttemptAt": "2027-01-01T19:52:55+00:00",
+      "lastSuccessAt": "2027-01-01T19:52:55+00:00",
       "url": "https://api.xfb315.com/brand/getBrandStatistics?brand_id=24990&type=all",
       "response": {
         "total": 5112,
@@ -47,8 +47,8 @@
     },
     "taopiaopiao": {
       "status": "success",
-      "lastAttemptAt": "2027-01-01T06:56:12+00:00",
-      "lastSuccessAt": "2027-01-01T06:56:12+00:00",
+      "lastAttemptAt": "2027-01-01T19:52:55+00:00",
+      "lastSuccessAt": "2027-01-01T19:52:55+00:00",
       "url": "https://api.xfb315.com/brand/getBrandStatistics?brand_id=18299&type=all",
       "response": {
         "total": 5272,
@@ -61,22 +61,22 @@
     },
     "motianlun": {
       "status": "success",
-      "lastAttemptAt": "2027-01-01T06:56:12+00:00",
-      "lastSuccessAt": "2027-01-01T06:56:12+00:00",
+      "lastAttemptAt": "2027-01-01T19:52:55+00:00",
+      "lastSuccessAt": "2027-01-01T19:52:55+00:00",
       "url": "https://api.xfb315.com/brand/getBrandStatistics?brand_id=18319&type=all",
       "response": {
-        "total": 3391,
+        "total": 3393,
         "end": 3390,
         "reply_count": 2443,
         "solve": 2314,
-        "solve_rate": 68.24,
-        "end_rate": 99.97
+        "solve_rate": 68.2,
+        "end_rate": 99.91
       }
     },
     "fenwandao": {
       "status": "success",
-      "lastAttemptAt": "2027-01-01T06:56:12+00:00",
-      "lastSuccessAt": "2027-01-01T06:56:12+00:00",
+      "lastAttemptAt": "2027-01-01T19:52:55+00:00",
+      "lastSuccessAt": "2027-01-01T19:52:55+00:00",
       "url": "https://api.xfb315.com/brand/getBrandStatistics?brand_id=54467&type=all",
       "response": {
         "total": 3316,
